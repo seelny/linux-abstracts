@@ -25,4 +25,3 @@ Total errors (4xx/5xx): $TOTAL_ERRORS
 IPs with most errors: $TOP_IPS
 EOF
 
-echo "Анализ завершен! Отчет сохранен в: $REPORT_FILE"
